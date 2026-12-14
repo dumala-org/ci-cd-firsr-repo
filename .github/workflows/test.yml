@@ -1,0 +1,9 @@
+name: test-workflow
+on: workflow_dispatch
+jobs:
+  testjob1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greeting
+        run: echo "Hello world"
+  
