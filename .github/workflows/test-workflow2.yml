@@ -1,0 +1,10 @@
+name: test-workflow2
+on: workflow_dispatch
+jobs:
+  second-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: addition
+        run: 1+2
+        
+        
